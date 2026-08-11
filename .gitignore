@@ -1,0 +1,37 @@
+# Credenciais e configurações locais
+.env
+.env.*
+!.env.example
+
+# Dados e planilhas
+data/
+*.xlsx
+*.xls
+*.csv
+
+# Screenshots e evidências de erro
+erros/
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+*.log
+logs/
+
+# Ambiente virtual Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Drivers de navegador
+chromedriver*
+msedgedriver*
+
+# Arquivos de sistema e IDE
+.DS_Store
+.vscode/
+.idea/
